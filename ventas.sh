@@ -1,6 +1,6 @@
 #!/bin/bash
 # Sistema de gestion de ventas
-
+#prueba
 ARCHIVO_USUARIOS="usuarios.txt"
 ARCHIVO_PRODUCTOS="productos.txt"
 USUARIO_LOGUEADO=""
