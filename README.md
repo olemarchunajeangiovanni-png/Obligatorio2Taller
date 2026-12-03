@@ -1,1 +1,5 @@
 # Obligatorio 2 - Taller de Tecnologías 1
+
+## Registro semanal
+
+- 2026-12-03 11:43: Lineas modificadas en los ultimos 7 dias: 68 (2 commits)
