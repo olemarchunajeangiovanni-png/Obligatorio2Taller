@@ -1,4 +1,5 @@
 #!/bin/bash
+# Sistema de gestion de ventas
 
 ARCHIVO_USUARIOS="usuarios.txt"
 ARCHIVO_PRODUCTOS="productos.txt"
@@ -209,3 +210,4 @@ while [ $SALIR -eq 0 ]; do
         esac
     fi
 done
+
